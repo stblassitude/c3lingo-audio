@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/livekit/webrtc-xcframework",
       "state" : {
-        "revision" : "d972326fbabfa61c527e4774ed41bf83d3b8af09",
-        "version" : "150.7871.6"
+        "revision" : "0aeab84526aa1ab982ecf67378a3b4ef967b8fbe",
+        "version" : "150.7871.10"
       }
     }
   ],

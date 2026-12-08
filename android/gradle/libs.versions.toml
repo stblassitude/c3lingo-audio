@@ -13,7 +13,7 @@ okhttp = "5.5.1"
 swiperefreshlayout = "1.2.0"
 webkit = "1.18.0"
 # LiveKit's WebRTC build, the same version as the Apple app's webrtc-xcframework
-webrtc = "150.7871.04"
+webrtc = "150.7871.10"
 
 [libraries]
 androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activity" }

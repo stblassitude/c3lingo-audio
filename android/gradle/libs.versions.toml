@@ -1,7 +1,7 @@
 [versions]
 agp = "9.5.1"
 kotlin = "2.4.21"
-activity = "1.13.0"
+activity = "1.13.1"
 composeBom = "2026.09.00"
 coreKtx = "1.19.1"
 coreSplashscreen = "1.2.0"
